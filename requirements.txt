@@ -1,4 +1,4 @@
-pytest==4.6.3
+pytest==9.0.3
 allure-pytest==2.6.5
 selenium==3.141.0
 request==2019.4.13
